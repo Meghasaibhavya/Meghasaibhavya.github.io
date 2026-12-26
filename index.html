@@ -248,6 +248,12 @@
       gap: 1.25rem;
     }
 
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.25rem;
+    }
+
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -273,7 +279,7 @@
     }
 
     .card h3 {
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       font-weight: 700;
       color: var(--text);
     }
@@ -351,14 +357,14 @@
     /* Certs */
     .cert-list {
       display: grid;
-      gap: 0.9rem;
+      gap: 0.85rem;
     }
 
     .cert-item {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 1.15rem 1.4rem;
+      padding: 1.1rem 1.4rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -368,21 +374,43 @@
 
     .cert-title {
       font-weight: 700;
-      font-size: 1rem;
+      font-size: 0.98rem;
     }
 
     .cert-sub {
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    .cert-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
     }
 
     .cert-id {
       font-family: var(--mono);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--green);
       background: var(--green-soft);
-      padding: 0.3rem 0.65rem;
+      padding: 0.28rem 0.65rem;
       border-radius: 6px;
+    }
+
+    .cert-link {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      padding: 0.28rem 0.65rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--accent);
+    }
+
+    .cert-link:hover {
+      border-color: var(--accent);
     }
 
     footer {
@@ -429,12 +457,13 @@
       </div>
       <h1>Megha Sai Bhavya Kasina</h1>
       <p class="subtitle">
-        MS Cybersecurity candidate at Northeastern University focused on AI agent security, network defense, packet analysis, and building practical security tooling.
+        MS Cybersecurity candidate at Northeastern University focused on AI agent security, network traffic analysis, SOC operations, and defensive security tooling.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://github.com/Meghasaibhavya" target="_blank" rel="noopener">GitHub Profile</a>
-        <a class="btn" href="#projects">View Security Projects</a>
-        <a class="btn" href="mailto:meghasaibhavyakasina@gmail.com">Contact Me</a>
+        <a class="btn btn-primary" href="https://github.com/Meghasaibhavya" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/megha-sai-bhavya-kasina-62312824b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="mailto:meghasaibhavyakasina@gmail.com">Email</a>
       </div>
     </section>
 
@@ -445,10 +474,10 @@
       <div class="about-card">
         <div>
           <p>
-            I am a graduate student pursuing a Master of Science in Cybersecurity at Northeastern University's Khoury College of Computer Sciences in Boston, Massachusetts. My work spans offensive and defensive security—from testing prompt-injection boundaries in LLM tool pipelines to analyzing network traffic in virtualized home labs.
+            I am a graduate student pursuing a Master of Science in Cybersecurity at Northeastern University's Khoury College of Computer Sciences in Boston, Massachusetts. My work spans offensive and defensive security—from enforcing code-level guardrails against prompt injection in LLM tool pipelines to analyzing PCAP traffic and alerts in virtualized lab environments.
           </p>
           <p>
-            Starting January 2027, I will join VenueHorn as a Cybersecurity Specialist Co-op. Outside coursework, I actively compete in Capture The Flag (CTF) challenges, contribute to open-source security tools, and build personal Android applications.
+            Starting January 2027, I will join VenueHorn as a Cybersecurity Specialist Co-op. Outside coursework, I compete in Capture The Flag (CTF) competitions with Northeastern's security community and build open-source Python security tools.
           </p>
         </div>
         <div class="quick-facts">
@@ -485,7 +514,7 @@
             </div>
             <div class="meta">Master of Science in Cybersecurity &bull; Khoury College of Computer Sciences &bull; Boston, MA</div>
             <p>
-              September 2025 – Expected May/December 2027. Graduate training in network security practices, foundations of cybersecurity, cryptography, and software engineering principles.
+              September 2025 – Expected May/December 2027. Graduate coursework in network security practices, foundations of cybersecurity, cryptography, and program design paradigms.
             </p>
           </div>
           <div class="tags">
@@ -504,7 +533,7 @@
             </div>
             <div class="meta">Computer Science &amp; Engineering &bull; Specialization in Cybersecurity</div>
             <p>
-              Completed undergraduate computer science curriculum with specialized coursework in operating systems, computer networks, system security, and defensive computing.
+              Completed undergraduate computer science curriculum with specialized training in operating systems, computer networks, system security, and defensive computing.
             </p>
           </div>
           <div class="tags">
@@ -521,7 +550,7 @@
     <section id="projects">
       <div class="section-label">03 // Hands-On Work</div>
       <h2>Featured Projects</h2>
-      <div class="grid-2">
+      <div class="grid-3">
         <div class="card">
           <div>
             <div class="card-header">
@@ -542,7 +571,7 @@
             </div>
             <div class="card-links">
               <a href="https://github.com/Meghasaibhavya/ai-agent-security-fix" target="_blank" rel="noopener">Main Repo &rarr;</a>
-              <a href="https://github.com/Meghasaibhavya/ai-agent-security-fix/tree/go-wild" target="_blank" rel="noopener">Red Team Arena (go-wild) &rarr;</a>
+              <a href="https://github.com/Meghasaibhavya/ai-agent-security-fix/tree/go-wild" target="_blank" rel="noopener">Red Team Arena &rarr;</a>
             </div>
           </div>
         </div>
@@ -555,7 +584,7 @@
             </div>
             <div class="meta">Oracle VirtualBox &bull; Kali Linux &bull; Wireshark</div>
             <p>
-              Built and documented a virtualized cybersecurity lab for network traffic capture, protocol inspection, vulnerability testing, and Linux security hardening exercises.
+              Built and documented a virtualized cybersecurity lab for network traffic capture, PCAP protocol inspection, vulnerability testing, and Linux security hardening exercises.
             </p>
           </div>
           <div>
@@ -591,27 +620,7 @@
             </div>
             <div class="card-links">
               <a href="https://github.com/Meghasaibhavya/cybersecurity-scripts" target="_blank" rel="noopener">Scripts Repo &rarr;</a>
-              <a href="https://github.com/Meghasaibhavya/overthewire" target="_blank" rel="noopener">Bandit Walkthroughs &rarr;</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="card">
-          <div>
-            <div class="card-header">
-              <h3>Indian Nutrition &amp; Health Connect App</h3>
-              <span class="badge">Android</span>
-            </div>
-            <div class="meta">Android Studio &bull; Google Health Connect API</div>
-            <p>
-              Personal Android application built for Google Pixel 9a that reads daily step counts, active calories, weight, and height via Google Health Connect and pairs them with a custom Indian cooked-food portion database.
-            </p>
-          </div>
-          <div>
-            <div class="tags">
-              <span class="tag">Android Studio</span>
-              <span class="tag">Health Connect</span>
-              <span class="tag">Mobile Dev</span>
+              <a href="https://github.com/Meghasaibhavya/overthewire" target="_blank" rel="noopener">Bandit Notes &rarr;</a>
             </div>
           </div>
         </div>
@@ -627,11 +636,24 @@
           <h3>// Security &amp; Analysis</h3>
           <div class="tags">
             <span class="tag">Wireshark</span>
+            <span class="tag">TCPDump</span>
+            <span class="tag">Splunk</span>
             <span class="tag">Kali Linux</span>
             <span class="tag">AI Agent Guardrails</span>
             <span class="tag">Prompt Injection Defense</span>
-            <span class="tag">Network Analysis</span>
+            <span class="tag">PCAP Analysis</span>
             <span class="tag">Oracle VirtualBox</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <h3>// Governance &amp; AppSec</h3>
+          <div class="tags">
+            <span class="tag">Penetration Testing</span>
+            <span class="tag">Vulnerability Management</span>
+            <span class="tag">Phishing Simulation</span>
+            <span class="tag">Risk Assessment</span>
+            <span class="tag">SDLC &amp; ITGC Controls</span>
           </div>
         </div>
 
@@ -642,7 +664,6 @@
             <span class="tag">Git &amp; GitHub</span>
             <span class="tag">Linux CLI</span>
             <span class="tag">HTML / CSS / JS</span>
-            <span class="tag">Android Studio</span>
           </div>
         </div>
 
@@ -653,8 +674,8 @@
             <span class="tag">TryHackMe</span>
             <span class="tag">picoCTF</span>
             <span class="tag">OverTheWire Bandit</span>
-            <span class="tag">CSAW CTF</span>
             <span class="tag">Snyk Fetch the Flag</span>
+            <span class="tag">CSAW CTF</span>
           </div>
         </div>
       </div>
@@ -662,46 +683,91 @@
 
     <!-- Certifications -->
     <section id="certs">
-      <div class="section-label">05 // Credentials</div>
-      <h2>Certifications &amp; Recognition</h2>
+      <div class="section-label">05 // Credentials &amp; Simulations</div>
+      <h2>Certifications &amp; Training</h2>
       <div class="cert-list">
         <div class="cert-item">
           <div>
             <div class="cert-title">AI Agent Security &amp; Prompt Injection with IBM</div>
-            <div class="cert-sub">ProoV &amp; IBM SkillsBuild &bull; Score: 92/100 (Rule-of-Two Design, Defence-in-Depth, Risk Communication)</div>
+            <div class="cert-sub">ProoV &amp; IBM SkillsBuild &bull; Dec 2026 &bull; Score: 92/100 (Rule-of-Two Design, Defence-in-Depth)</div>
           </div>
-          <span class="cert-id">ID: PRV-2026-FC4E769C</span>
+          <div class="cert-meta">
+            <span class="cert-id">ID: PRV-2026-FC4E769C</span>
+            <a class="cert-link" href="https://goproov.com" target="_blank" rel="noopener">Verify &rarr;</a>
+          </div>
         </div>
 
         <div class="cert-item">
           <div>
-            <div class="cert-title">CodePath Intermediate Cybersecurity (CYB102)</div>
-            <div class="cert-sub">Completed hands-on SOC, SIEMsational CTF, and incident investigation labs</div>
+            <div class="cert-title">Introduction to Network Analysis</div>
+            <div class="cert-sub">Security Blue Team &bull; May 2026 &bull; PCAP Analysis with Wireshark &amp; TCPDump</div>
+          </div>
+          <span class="cert-id">ID: 353153701</span>
+        </div>
+
+        <div class="cert-item">
+          <div>
+            <div class="cert-title">Introduction to Penetration Testing</div>
+            <div class="cert-sub">Security Blue Team &bull; May 2026 &bull; Ethical Hacking &amp; Assessment Scopes</div>
+          </div>
+          <span class="cert-id">ID: 428929066</span>
+        </div>
+
+        <div class="cert-item">
+          <div>
+            <div class="cert-title">Intro to Splunk</div>
+            <div class="cert-sub">Splunk Education &bull; May 2026 &bull; SIEM Log Search &amp; Fundamentals</div>
           </div>
           <span class="cert-id">Completed</span>
         </div>
 
         <div class="cert-item">
           <div>
-            <div class="cert-title">Hacktoberfest 2025 Supercontributor</div>
-            <div class="cert-sub">Recognized for merged open-source pull requests on GitHub</div>
+            <div class="cert-title">CodePath Intermediate Cybersecurity (CYB102)</div>
+            <div class="cert-sub">Hands-on SOC Operations, Incident Investigation &amp; SIEMsational CTF</div>
           </div>
-          <span class="cert-id">2025 Badge</span>
+          <span class="cert-id">Completed</span>
         </div>
 
         <div class="cert-item">
           <div>
-            <div class="cert-title">ISC2 Certified in Cybersecurity (CC)</div>
-            <div class="cert-sub">Entry-level cybersecurity certification candidate</div>
+            <div class="cert-title">Career Essentials in Cybersecurity &amp; Pen Testing</div>
+            <div class="cert-sub">Microsoft &amp; LinkedIn Learning &bull; Jan 2026 &bull; Threat &amp; Vulnerability Management</div>
           </div>
-          <span class="cert-id">In Progress</span>
+          <span class="cert-id">Verified Path</span>
+        </div>
+
+        <div class="cert-item">
+          <div>
+            <div class="cert-title">Cybersecurity &amp; Consulting Job Simulations (Mastercard &amp; PwC)</div>
+            <div class="cert-sub">Forage &bull; Oct 2025 &bull; Phishing Simulations, Risk Assessment, SDLC &amp; ITGC Controls Testing</div>
+          </div>
+          <span class="cert-id">Verified</span>
+        </div>
+
+        <div class="cert-item">
+          <div>
+            <div class="cert-title">Snyk Fetch the Flag CTF 2026 &amp; Hacktoberfest 2025 Supercontributor</div>
+            <div class="cert-sub">Ranked 115 / 1,539 teams (1,500 pts with CYBER_NEU) &bull; Open-Source Contributor Badge</div>
+          </div>
+          <span class="cert-id">Competitions &amp; OSS</span>
+        </div>
+
+        <div class="cert-item">
+          <div>
+            <div class="cert-title">Web Development Fundamentals</div>
+            <div class="cert-sub">IBM SkillsBuild &bull; Sep 2024 &bull; HTML, CSS &amp; JavaScript Foundations</div>
+          </div>
+          <div class="cert-meta">
+            <a class="cert-link" href="https://www.credly.com/go/QxiwYbVJ" target="_blank" rel="noopener">Credly Badge &rarr;</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    Built by Megha Sai Bhavya Kasina &bull; Hosted on GitHub Pages
+    Megha Sai Bhavya Kasina &bull; <a href="https://github.com/Meghasaibhavya" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.linkedin.com/in/megha-sai-bhavya-kasina-62312824b/" target="_blank" rel="noopener">LinkedIn</a>
   </footer>
 </body>
 </html>
